@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "GH Reza Khoshdel"
+  },
+  "description": "برای طراحی، نگارش، نقد مستقل و ممیزی مقاله، رساله، پایان‌نامه و یادداشت علوم سیاسی و فضای مجازی، ارزیابی منابع، سنجش توضیح‌های رقیب و بررسی اصالت فکری و آمادگی دفاع به کار ببر.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "composerIcon": "./assets/icon.svg",
+        "developerName": "GH Reza Khoshdel",
+        "displayName": "21.00",
+        "logo": "./assets/icon.svg",
+        "longDescription": "برای طراحی، نگارش، نقد مستقل و ممیزی مقاله، رساله، پایان‌نامه و یادداشت علوم سیاسی و فضای مجازی، ارزیابی منابع، سنجش توضیح‌های رقیب و بررسی اصالت فکری و آمادگی دفاع به کار ببر.",
+        "shortDescription": "پژوهش و نقد مستقل علوم سیاسی"
+      }
+    }
+  },
+  "name": "pscra-21",
+  "version": "21.0.0"
+}
